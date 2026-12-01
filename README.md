@@ -53,9 +53,9 @@ A false alarm leads to extra tests and stress, while a missed cancer sends the p
 
 ## Next steps
 
-- Cross-validation to measure how much results depend on the split
-- Analysis of the misclassified cases
 - An image-based project with an open breast ultrasound dataset and transfer learning
+
+- Grad-CAM visualizations to check what the model looks at
 
 ## How to run
 
